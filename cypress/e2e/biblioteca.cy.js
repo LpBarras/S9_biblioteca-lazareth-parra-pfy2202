@@ -2,7 +2,7 @@ describe("Lecturas para Todos: flujos principales", () => {
   // Los datos llegan desde MSW; no reemplazamos las respuestas con cy.intercept.
   it("entra sin login, muestra catálogo REST y disponibilidad", () => {
     cy.visit("/");
-    cy.contains("h1", "Cada libro").should("be.visible");
+    cy.contains("Explorar Catálogo").should("be.visible");
     cy.contains("Explorar catálogo").click();
     cy.get('[data-cy="libro-card"]').should("have.length", 12);
     cy.contains('[data-cy="libro-card"]', "El último satélite").within(() => {

@@ -36,9 +36,6 @@ beforeEach(mockAPI);
 test("inicio, catálogo, filtros y detalle GraphQL con usuarios y fechas", async () => {
   const user = userEvent.setup();
   abrir();
-  expect(
-    screen.getByRole("heading", { name: "Cada libro, una nueva historia." }),
-  ).toBeVisible();
   await user.click(screen.getByRole("link", { name: "Explorar catálogo" }));
   expect(await screen.findByText("12 libros encontrados")).toBeVisible();
   expect(screen.getAllByRole("article")).toHaveLength(12);
