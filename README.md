@@ -35,7 +35,28 @@ El estado no se actualiza automáticamente por el día actual ya que no un siste
 No incluye autenticación, modificación de datos ni operaciones de préstamo.
 
 ## Instalación y ejecución
+npm install
+npm run dev
 
+## Pruebas y compilación
+
+- `npm run test`: pruebas unitarias.
+- `npm run test:coverage`: ejecuta las pruebas unitarias y genera el informe de cobertura.
+- `npm run test:e2e:coverage`: ejecuta las pruebas end-to-end y genera informe.
+- `npm run lint`: verifica la calidad del código mediante ESLint.
+- `npm run build`: genera la versión de producción.
+- `npm run preview`: permite visualizar la versión compilada.
 
 El reporte unitario esta en `coverage/index.html`. El reporte E2E en `coverage-e2e/index.html .
 
+## hrramientas extras utilizadas
+
+- Babel: permite que Jest interprete correctamente el código JavaScript moderno y JSX utilizado en React.
+- jsdom:simula el DOM del navegador para ejecutar pruebas de componentes sin abrir la aplicación.
+- Istanbul, nyc y Cypress Code Coverage: permiten medir y generar informes de cobertura de las pruebas e2e
+- start-server-and-test: automatiza el inicio del servidor y la ejecución de las pruebas Cypress.
+- useConsulta: hook personalizado que reutiliza la lógica de consultas, estados de carga, errores y reintentos.
+- useCallback: mantiene estable la función de consulta y evita solicitudes innecesarias.
+- flatMap permite agrupar y combinar los libros, respetando el máximo de diez distintos por género.
+- Normalización de caracteres para búsquedas sin distinguir mayúsculas, minúsculas ni tildes.
+- @apply: permite agrupar clases de Tailwind CSS para reutilizar estilos.
