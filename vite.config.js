@@ -6,7 +6,7 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineConfig(({ mode, command, isPreview }) => ({
   base:
     command === "build" || isPreview
-      ? "/biblioteca-lazareth-parra-pfy2202/"
+      ? "/S9_biblioteca-lazareth-parra-pfy2202/"
       : "/",
   plugins: [
     react({
